@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35130.168
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SkgUserAccountBook", "SkgUserAccountBook\SkgUserAccountBook.csproj", "{9CECA7F4-945B-485A-AFED-7AD0EC008584}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CECA7F4-945B-485A-AFED-7AD0EC008584}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CECA7F4-945B-485A-AFED-7AD0EC008584}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CECA7F4-945B-485A-AFED-7AD0EC008584}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CECA7F4-945B-485A-AFED-7AD0EC008584}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CE6FEDF-5D0F-48DC-9625-CF317641D8AB}
+	EndGlobalSection
+EndGlobal
